@@ -1,0 +1,22 @@
+.banner {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.banner h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+}
+h2 {
+    color: rgba(30, 58, 138, 0.9);
+    font-family: Georgia, serif;
+}
+.footer-note {
+    font-style: italic;
+    font-size: 0.9em;
+    text-align: right;
+    color: gray;
+}

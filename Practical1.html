@@ -1,0 +1,46 @@
+Aim: To understand Client–Server Architecture and inspect HTTP Requests and Responses using Browser Developer Tools.
+
+Program:
+What is Client–Server Architecture?
+    It is a communication model used by devices over the internet to exchange data. It consists of two main components:
+
+    Client: The user's device or web browser that requests data or services (such as loading a webpage).
+
+    Server: A remote system that hosts the website files and sends the requested data back to the client.
+
+Simple Example:
+    When I enter [www.google.com](https://www.google.com) into the browser's address bar:
+
+    The browser (client) sends an HTTP request over the internet to Google's server.
+
+    Google's server processes the request and sends back the webpage files as an HTTP response.
+
+    The browser receives this response and renders the webpage on the screen.
+
+    This entire exchange follows HTTP (HyperText Transfer Protocol).
+
+Steps to Observe HTTP Request and Response:
+
+    Open the Google Chrome web browser.
+
+    Visit any website, such as [https://www.chitkara.edu.in](https://www.chitkara.edu.in).
+
+    Press F12 (or right-click and select Inspect) to open Chrome Developer Tools.
+
+    Switch to the Network tab at the top of the DevTools panel.
+
+    Press Ctrl + R to refresh the page and capture the network traffic.
+
+    Select the first entry in the request list (the main HTML document).
+
+    In the Headers pane on the right, inspect the following details:
+
+    Request Method: GET (indicates the browser is fetching data from the server)
+
+    Status Code: 200 OK (confirms the server processed the request successfully)
+
+    Headers: Metadata exchanged between the client and server (such as content type, browser info, and server details)
+
+Observation:
+    Request Method: GET
+    Status Code: 200 OK
