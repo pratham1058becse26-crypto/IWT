@@ -1,0 +1,105 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <title>Student Registration Portal</title> 
+
+</head> 
+
+<body> 
+
+    <h2>Student Registration Form</h2> 
+
+    <form action="#" method="post"> 
+
+        <!-- Text & Password Fields --> 
+
+        <label for="name">Full Name:</label><br> 
+
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br> 
+
+  
+
+        <label for="roll">Roll Number:</label><br> 
+
+        <input type="text" id="roll" name="roll" placeholder="Enter roll number" required><br><br> 
+
+  
+
+        <label for="pass">Password:</label><br> 
+
+        <input type="password" id="pass" name="pass" required><br><br> 
+
+  
+
+        <!-- Radio Buttons --> 
+
+        <label>Gender:</label><br> 
+
+        <input type="radio" id="male" name="gender" value="Male"> 
+
+        <label for="male">Male</label> 
+
+        <input type="radio" id="female" name="gender" value="Female"> 
+
+        <label for="female">Female</label><br><br> 
+
+  
+
+        <!-- Dropdown List --> 
+
+        <label for="branch">Select Branch:</label><br> 
+
+        <select id="branch" name="branch"> 
+
+            <option value="cse">B.E. CSE</option> 
+
+            <option value="ai">B.E. CSE (AI & ML)</option> 
+
+            <option value="ece">B.E. ECE</option> 
+
+        </select><br><br> 
+
+  
+
+        <!-- Checkboxes --> 
+
+        <label>Skills Known:</label><br> 
+
+        <input type="checkbox" id="cpp" name="skills" value="C++"> 
+
+        <label for="cpp">C / C++</label> 
+
+        <input type="checkbox" id="web" name="skills" value="Web"> 
+
+        <label for="web">HTML5 & CSS3</label> 
+
+        <input type="checkbox" id="linux" name="skills" value="Linux"> 
+
+        <label for="linux">Linux</label><br><br> 
+
+  
+
+        <!-- Text Area --> 
+
+        <label for="address">Address:</label><br> 
+
+        <textarea id="address" name="address" rows="3" cols="30" placeholder="Enter your address"></textarea><br><br> 
+
+  
+
+        <!-- Buttons --> 
+
+        <button type="submit">Register</button> 
+
+        <button type="reset">Reset</button> 
+
+    </form> 
+
+</body> 
+
+</html> 
