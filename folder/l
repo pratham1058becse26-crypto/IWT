@@ -1,0 +1,99 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Responsive Food Menu</title> 
+
+    <style> 
+
+        * { box-sizing: border-box; } 
+
+        body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; } 
+
+        header { display: flex; flex-direction: column; align-items: center; margin-bottom: 20px; } 
+
+        .menu-container { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 18px; max-width: 900px; margin: 0 auto; } 
+
+        .item-card { flex: 1 1 250px; display: flex; flex-direction: column; justify-content: space-between; background: white; border: 1px solid #ddd; border-radius: 8px; padding: 16px; } 
+
+        .price { color: #16a34a; font-weight: bold; font-size: 18px; margin-top: 10px; } 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+  
+
+    <header> 
+
+        <h1>Chitkara Campus Cafe</h1> 
+
+        <p>Fresh & Affordable Student Menu</p> 
+
+    </header> 
+
+  
+
+    <div class="menu-container"> 
+
+        <div class="item-card"> 
+
+            <div> 
+
+                <h3>Veg Cheese Sandwich</h3> 
+
+                <p>Grilled brown bread stuffed with fresh veggies and melted cheese.</p> 
+
+            </div> 
+
+            <div class="price">Rs. 80</div> 
+
+        </div> 
+
+  
+
+        <div class="item-card"> 
+
+            <div> 
+
+                <h3>Paneer Tikka Wrap</h3> 
+
+                <p>Soft tortilla roll filled with spicy marinated paneer and mint sauce.</p> 
+
+            </div> 
+
+            <div class="price">Rs. 120</div> 
+
+        </div> 
+
+  
+
+        <div class="item-card"> 
+
+            <div> 
+
+                <h3>Cold Coffee</h3> 
+
+                <p>Chilled creamy espresso blended with milk and chocolate syrup.</p> 
+
+            </div> 
+
+            <div class="price">Rs. 90</div> 
+
+        </div> 
+
+    </div> 
+
+  
+
+</body> 
+
+</html>
