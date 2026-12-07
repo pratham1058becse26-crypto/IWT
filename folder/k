@@ -1,0 +1,51 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <title>Product Card Layout</title> 
+
+    <style> 
+
+        * { box-sizing: border-box; } 
+
+        body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 20px; } 
+
+        .card { width: 300px; height: 340px; background-color: white; border: 2px solid #cbd5e1; border-radius: 8px; padding: 18px; margin: 30px auto; } 
+
+        .badge { background-color: #dbeafe; color: #1e3a8a; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; } 
+
+        .price { font-size: 22px; color: #16a34a; font-weight: bold; margin: 14px 0; } 
+
+        .btn { width: 100%; padding: 10px; background-color: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; margin-top: 10px; } 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+  
+
+    <div class="card"> 
+
+        <span class="badge">Best Seller</span> 
+
+        <h2>Wireless Earbuds</h2> 
+
+        <p>Active noise cancellation with 30-hour battery life and fast USB-C charging.</p> 
+
+        <p class="price">Rs. 2,499</p> 
+
+        <button class="btn">Buy Now</button> 
+
+    </div> 
+
+  
+
+</body> 
+
+</html> 
