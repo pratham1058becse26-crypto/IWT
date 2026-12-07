@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <title>Student Profile - Arhan</title> 
+
+    <style> 
+
+        body { font-family: Arial, sans-serif; color: #222; background: #f4f6f9; margin: 20px; } 
+
+        h1 { color: gray; } 
+
+        p { line-height: 1.5; } 
+
+        .title { color: green; } 
+
+        .card { background: white; padding: 15px; border: 1px solid #ddd; max-width: 500px; } 
+
+        #student-name { color: #1e3a8a; } 
+
+        .card p { margin: 8px 0; } 
+
+        a[target="_blank"] { color: #dc2626; font-weight: bold; text-decoration: none; } 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+  
+
+    <div class="card"> 
+
+        <h1 id="student-name" class="title">Arhan</h1> 
+
+        <p><strong>Course:</strong> B.E. Computer Science & Engineering</p> 
+
+        <p><strong>University:</strong> Chitkara University</p> 
+
+        <p><strong>Skills:</strong> C++, HTML5, CSS3</p> 
+
+        <p> 
+
+            <strong>GitHub:</strong> 
+
+            <a href="https://github.com/arhan" target="_blank">github.com/arhan</a> 
+
+        </p> 
+
+    </div> 
+
+  
+
+</body> 
+
+</html> 
