@@ -1,0 +1,62 @@
+
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <title>Pseudo-Classes & Pseudo-Elements</title> 
+
+    <style> 
+
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f6f9; } 
+
+        .card { background: white; padding: 16px; border: 1px solid #ddd; max-width: 450px; } 
+
+        h2::before { content: "★ "; color: #f59e0b; } 
+
+        .notice::after { content: " (NEW)"; color: #dc2626; font-weight: bold; } 
+
+        li:first-child { font-weight: bold; color: #1e3a8a; } 
+
+        input:focus { outline: 2px solid #1e3a8a; } 
+
+        button { background: #1e3a8a; color: white; border: none; padding: 8px 14px; cursor: pointer; } 
+
+        button:hover { background: #172554; } 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+  
+
+    <div class="card"> 
+
+        <h2>Notice Board</h2> 
+
+        <p class="notice">Lab File Submission</p> 
+
+        <ul> 
+
+            <li>Web Technologies (HTML5 & CSS3)</li> 
+
+            <li>C++ Programming</li> 
+
+        </ul> 
+
+        <input type="text" placeholder="Enter Name"> 
+
+        <button>Submit</button> 
+
+    </div> 
+
+  
+
+</body> 
+
+</html> 
